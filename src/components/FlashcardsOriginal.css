@@ -1,0 +1,136 @@
+/* Scoped original styles from flashcards.zip */
+.fc-orig {
+  font-family: system-ui, sans-serif;
+  background: #f4f5f7;
+  color: #1f2430;
+  border-radius: 12px;
+}
+
+.fc-orig .fc-app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 16px 32px;
+}
+
+.fc-orig h1 {
+  margin: 0 0 4px;
+  font-size: 1.8rem;
+  color: #1f2430;
+}
+
+.fc-orig .sub {
+  color: #667;
+  margin: 0 0 20px;
+}
+
+.fc-orig section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.fc-orig h2 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: #1f2430;
+}
+
+.fc-orig label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 10px 0 4px;
+  color: #1f2430;
+}
+
+.fc-orig input,
+.fc-orig textarea,
+.fc-orig select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  font: inherit;
+  color: #1f2430;
+  background: #fff;
+  border: 1px solid #c9ced8;
+  border-radius: 8px;
+}
+
+.fc-orig textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.fc-orig button {
+  font: inherit;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #3b5bdb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.fc-orig button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fc-orig button.secondary {
+  background: #e3e6ee;
+  color: #1f2430;
+}
+
+.fc-orig button.danger {
+  background: #e03131;
+}
+
+.fc-orig .row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.fc-orig .fc-card {
+  border: 1px solid #dde1ea;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-top: 10px;
+  background: #fff;
+  color: #1f2430;
+}
+
+.fc-orig .fc-card .q {
+  font-weight: 600;
+}
+
+.fc-orig .fc-card .a {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #ccd;
+  white-space: pre-wrap;
+}
+
+.fc-orig .card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.fc-orig .card-actions button {
+  padding: 4px 10px;
+  font-size: 0.85rem;
+}
+
+.fc-orig .muted {
+  color: #778;
+  font-size: 0.9rem;
+}
+
+.fc-orig .msg {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
